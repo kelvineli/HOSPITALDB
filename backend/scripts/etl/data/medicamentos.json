@@ -1,0 +1,137 @@
+[
+{
+"nombre": "Paracetamol 500mg",
+"generico": "Paracetamol",
+"presentacion": "Tabletas",
+"concentracion": "500mg",
+"stock": 200,
+"stockMin": 30,
+"precio": 1.50
+},
+{
+"nombre": "Ibuprofeno 400mg",
+"generico": "Ibuprofeno",
+"presentacion": "Tabletas",
+"concentracion": "400mg",
+"stock": 180,
+"stockMin": 25,
+"precio": 2.25
+},
+{
+"nombre": "Amoxicilina 500mg",
+"generico": "Amoxicilina",
+"presentacion": "Cápsulas",
+"concentracion": "500mg",
+"stock": 120,
+"stockMin": 20,
+"precio": 3.75
+},
+{
+"nombre": "Metformina 850mg",
+"generico": "Metformina",
+"presentacion": "Tabletas",
+"concentracion": "850mg",
+"stock": 150,
+"stockMin": 20,
+"precio": 1.80
+},
+{
+"nombre": "Losartán 50mg",
+"generico": "Losartán Potásico",
+"presentacion": "Tabletas",
+"concentracion": "50mg",
+"stock": 140,
+"stockMin": 15,
+"precio": 2.90
+},
+{
+"nombre": "Omeprazol 20mg",
+"generico": "Omeprazol",
+"presentacion": "Cápsulas",
+"concentracion": "20mg",
+"stock": 160,
+"stockMin": 25,
+"precio": 2.10
+},
+{
+"nombre": "Salbutamol Inhalador",
+"generico": "Salbutamol",
+"presentacion": "Inhalador",
+"concentracion": "100mcg/dosis",
+"stock": 60,
+"stockMin": 10,
+"precio": 45.00
+},
+{
+"nombre": "Insulina NPH",
+"generico": "Insulina Isófana",
+"presentacion": "Inyectable",
+"concentracion": "100UI/ml",
+"stock": 40,
+"stockMin": 10,
+"precio": 95.00
+},
+{
+"nombre": "Ceftriaxona 1g",
+"generico": "Ceftriaxona",
+"presentacion": "Inyectable",
+"concentracion": "1g",
+"stock": 75,
+"stockMin": 15,
+"precio": 18.50
+},
+{
+"nombre": "Diclofenaco 50mg",
+"generico": "Diclofenaco Sódico",
+"presentacion": "Tabletas",
+"concentracion": "50mg",
+"stock": 110,
+"stockMin": 20,
+"precio": 1.95
+},
+{
+"nombre": "Loratadina 10mg",
+"generico": "Loratadina",
+"presentacion": "Tabletas",
+"concentracion": "10mg",
+"stock": 130,
+"stockMin": 20,
+"precio": 1.25
+},
+{
+"nombre": "Furosemida 40mg",
+"generico": "Furosemida",
+"presentacion": "Tabletas",
+"concentracion": "40mg",
+"stock": 90,
+"stockMin": 15,
+"precio": 2.40
+},
+{
+"nombre": "Enalapril 10mg",
+"generico": "Enalapril Maleato",
+"presentacion": "Tabletas",
+"concentracion": "10mg",
+"stock": 125,
+"stockMin": 20,
+"precio": 2.75
+},
+{
+"nombre": "Azitromicina 500mg",
+"generico": "Azitromicina",
+"presentacion": "Tabletas",
+"concentracion": "500mg",
+"stock": 70,
+"stockMin": 10,
+"precio": 6.50
+},
+{
+"nombre": "Clorfeniramina 4mg",
+"generico": "Clorfeniramina",
+"presentacion": "Tabletas",
+"concentracion": "4mg",
+"stock": 100,
+"stockMin": 15,
+"precio": 0.95
+}
+]

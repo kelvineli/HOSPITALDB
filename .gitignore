@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (NUNCA subir esto)
+.env
+backend/.env
+
+# Builds
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db

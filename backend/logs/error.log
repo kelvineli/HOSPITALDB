@@ -1,0 +1,319 @@
+2026-06-06 17:29:09 [error]: Prisma error: 
+Invalid `prisma.prescripcion.create()` invocation:
+
+{
+  data: {
+    diagnosticoId: 83,
+    medicoId: 7,
+    medicamentoId: 2,
+    dosis: "1 pastilla",
+    frecuencia: "Cada 8 horas",
+    duracionDias: 5,
+    cantidad: 3,
+    ~~~~~~~~
+    instrucciones: null,
+?   id?: Int,
+?   creadoEn?: DateTime
+  },
+  include: {
+    medicamento: true,
+    medico: {
+      select: {
+        nombres: true,
+        apellidos: true
+      }
+    }
+  }
+}
+
+Unknown argument `cantidad`. Available options are marked with ?.
+2026-06-06 17:36:57 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 17:36:57 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:02:23 [error]: Prisma error: 
+Invalid `prisma.medico.findMany()` invocation:
+
+{
+  where: {
+    activo: true,
++   usuarioId: {
++     equals: Int | IntFieldRefInput,
++     in: Int[],
++     notIn: Int[],
++     lt: Int | IntFieldRefInput,
++     lte: Int | IntFieldRefInput,
++     gt: Int | IntFieldRefInput,
++     gte: Int | IntFieldRefInput,
++     not: Int | NestedIntFilter
++   }
+  },
+  select: {
+    id: true,
+    nombres: true,
+    apellidos: true,
+    especialidad: true,
+    numeroColegiado: true
+  },
+  orderBy: {
+    apellidos: "asc"
+  }
+}
+
+Argument `usuarioId` must not be null.
+2026-06-06 18:02:23 [error]: Prisma error: 
+Invalid `prisma.enfermero.findMany()` invocation:
+
+{
+  where: {
+    activo: true,
++   usuarioId: {
++     equals: Int | IntFieldRefInput,
++     in: Int[],
++     notIn: Int[],
++     lt: Int | IntFieldRefInput,
++     lte: Int | IntFieldRefInput,
++     gt: Int | IntFieldRefInput,
++     gte: Int | IntFieldRefInput,
++     not: Int | NestedIntFilter
++   }
+  },
+  select: {
+    id: true,
+    nombres: true,
+    apellidos: true,
+    turno: true
+  },
+  orderBy: {
+    apellidos: "asc"
+  }
+}
+
+Argument `usuarioId` must not be null.
+2026-06-06 18:05:02 [error]: Prisma error: 
+Invalid `prisma.medico.findMany()` invocation:
+
+{
+  where: {
+    activo: true,
++   usuarioId: {
++     equals: Int | IntFieldRefInput,
++     in: Int[],
++     notIn: Int[],
++     lt: Int | IntFieldRefInput,
++     lte: Int | IntFieldRefInput,
++     gt: Int | IntFieldRefInput,
++     gte: Int | IntFieldRefInput,
++     not: Int | NestedIntFilter
++   }
+  },
+  select: {
+    id: true,
+    nombres: true,
+    apellidos: true,
+    especialidad: true,
+    numeroColegiado: true
+  },
+  orderBy: {
+    apellidos: "asc"
+  }
+}
+
+Argument `usuarioId` must not be null.
+2026-06-06 18:05:02 [error]: Prisma error: 
+Invalid `prisma.enfermero.findMany()` invocation:
+
+{
+  where: {
+    activo: true,
++   usuarioId: {
++     equals: Int | IntFieldRefInput,
++     in: Int[],
++     notIn: Int[],
++     lt: Int | IntFieldRefInput,
++     lte: Int | IntFieldRefInput,
++     gt: Int | IntFieldRefInput,
++     gte: Int | IntFieldRefInput,
++     not: Int | NestedIntFilter
++   }
+  },
+  select: {
+    id: true,
+    nombres: true,
+    apellidos: true,
+    turno: true
+  },
+  orderBy: {
+    apellidos: "asc"
+  }
+}
+
+Argument `usuarioId` must not be null.
+2026-06-06 18:07:43 [error]: Prisma error: 
+Invalid `prisma.prescripcion.findMany()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:07:43 [error]: Prisma error: 
+Invalid `prisma.prescripcion.findMany()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:09:24 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:09:24 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:10:15 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+{
+  where: {
+    id: 298
+  },
+  include: {
+    paciente: {
+      select: {
+        id: true,
+        nombres: true,
+        apellidos: true,
+        fechaNacimiento: true
+      }
+    },
+    medico: {
+      select: {
+        id: true,
+        nombres: true,
+        apellidos: true,
+        especialidad: true
+      }
+    },
+    diagnostico: {
+      include: {
+        prescripciones: {
+          include: {
+            medicamento: {
+              select: {
+                id: true,
+                nombre: true,
+                presentacion: true,
+                concentracion: true,
+                cantidad: true,
+                ~~~~~~~~
+?               nombreGenerico?: true,
+?               stockActual?: true,
+?               stockMinimo?: true,
+?               precioUnitario?: true,
+?               activo?: true,
+?               creadoEn?: true,
+?               actualizadoEn?: true,
+?               prescripciones?: true,
+?               _count?: true
+              }
+            },
+            medico: {
+              select: {
+                nombres: true,
+                apellidos: true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+Unknown field `cantidad` for select statement on model `Medicamento`. Available options are marked with ?.
+2026-06-06 18:10:15 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+{
+  where: {
+    id: 298
+  },
+  include: {
+    paciente: {
+      select: {
+        id: true,
+        nombres: true,
+        apellidos: true,
+        fechaNacimiento: true
+      }
+    },
+    medico: {
+      select: {
+        id: true,
+        nombres: true,
+        apellidos: true,
+        especialidad: true
+      }
+    },
+    diagnostico: {
+      include: {
+        prescripciones: {
+          include: {
+            medicamento: {
+              select: {
+                id: true,
+                nombre: true,
+                presentacion: true,
+                concentracion: true,
+                cantidad: true,
+                ~~~~~~~~
+?               nombreGenerico?: true,
+?               stockActual?: true,
+?               stockMinimo?: true,
+?               precioUnitario?: true,
+?               activo?: true,
+?               creadoEn?: true,
+?               actualizadoEn?: true,
+?               prescripciones?: true,
+?               _count?: true
+              }
+            },
+            medico: {
+              select: {
+                nombres: true,
+                apellidos: true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+Unknown field `cantidad` for select statement on model `Medicamento`. Available options are marked with ?.
+2026-06-06 18:10:44 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:10:44 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:11:24 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:11:24 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".

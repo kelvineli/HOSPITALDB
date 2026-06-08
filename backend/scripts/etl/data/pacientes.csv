@@ -1,0 +1,26 @@
+dpi,nombres,apellidos,fechaNac,sangre,tel,email
+1234567890101,Ana María,Pérez López,1985-03-15,O_POS,55551234,ana.perez@email.com
+2345678901202,Carlos Eduardo,García Morales,1978-07-22,A_POS,55552345,carlos.garcia@email.com
+3456789012303,María Fernanda,Ramírez Soto,1992-11-08,B_POS,55553456,maria.ramirez@email.com
+4567890123404,José Luis,Hernández Cruz,1980-01-19,O_NEG,55554567,jose.hernandez@email.com
+5678901234505,Patricia Elena,Morales Díaz,1995-05-27,AB_POS,55555678,patricia.morales@email.com
+6789012345606,Luis Alberto,Rodríguez Pérez,1988-09-10,A_NEG,55556789,luis.rodriguez@email.com
+7890123456707,Claudia Isabel,Gómez Castillo,1975-12-03,B_NEG,55557890,claudia.gomez@email.com
+8901234567808,Miguel Ángel,Vásquez Méndez,1983-04-14,O_POS,55558901,miguel.vasquez@email.com
+9012345678909,Rosa Elena,Fuentes López,1991-06-21,A_POS,55559012,rosa.fuentes@email.com
+1123456789010,Héctor Manuel,Castro Ruiz,1970-10-30,AB_NEG,55560123,hector.castro@email.com
+2234567890121,Daniela Sofía,Reyes Morales,1998-02-12,O_POS,55561234,daniela.reyes@email.com
+3345678901232,Jorge Mario,Escobar Díaz,1986-08-05,A_POS,55562345,jorge.escobar@email.com
+4456789012343,Andrea Lucía,Chávez Flores,1993-03-17,B_POS,55563456,andrea.chavez@email.com
+5567890123454,Ricardo José,Ortega Pérez,1981-07-28,O_NEG,55564567,ricardo.ortega@email.com
+6678901234565,Paola Alejandra,Mejía Soto,1997-12-11,A_NEG,55565678,paola.mejia@email.com
+7789012345676,Fernando Enrique,Aguilar López,1976-05-09,B_NEG,55566789,fernando.aguilar@email.com
+8890123456787,Sandra Beatriz,Velásquez Ruiz,1989-01-25,AB_POS,55567890,sandra.velasquez@email.com
+9901234567898,Oscar David,Mendoza García,1984-06-18,O_POS,55568901,oscar.mendoza@email.com
+1012345678909,Verónica Patricia,Alvarado Cruz,1990-09-02,A_POS,55569012,veronica.alvarado@email.com
+2123456789011,Kevin Estuardo,Cifuentes Morales,1999-04-26,B_POS,55570123,kevin.cifuentes@email.com
+3234567890122,Karla Johana,Marroquín Díaz,1987-11-15,O_NEG,55571234,karla.marroquin@email.com
+4345678901233,Julio César,Navarro López,1979-02-07,A_NEG,55572345,julio.navarro@email.com
+5456789012344,Silvia Patricia,Pineda Soto,1994-08-29,AB_POS,55573456,silvia.pineda@email.com
+6567890123455,Edgar Antonio,Monterroso Pérez,1982-03-31,B_NEG,55574567,edgar.monterroso@email.com
+7678901234566,Gabriela Alejandra,Arriola Flores,1996-10-13,O_POS,55575678,gabriela.arriola@email.com

@@ -1,0 +1,436 @@
+2026-06-06 16:16:34 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 16:17:37 [warn]: Token inválido: invalid signature
+2026-06-06 16:17:37 [warn]: Token inválido: invalid signature
+2026-06-06 16:17:37 [warn]: Token inválido: invalid signature
+2026-06-06 16:17:37 [warn]: Token inválido: invalid signature
+2026-06-06 16:17:37 [warn]: Token inválido: invalid signature
+2026-06-06 16:17:37 [warn]: Token inválido: invalid signature
+2026-06-06 16:17:37 [warn]: Token inválido: invalid signature
+2026-06-06 16:17:37 [warn]: Token inválido: invalid signature
+2026-06-06 16:17:43 [warn]: Login fallido para usuario: admin desde ::1
+2026-06-06 16:17:54 [warn]: Login fallido para usuario: admin desde ::1
+2026-06-06 16:18:02 [info]: Login exitoso: admin (ADMIN)
+2026-06-06 16:19:26 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 16:20:03 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 16:20:10 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 16:20:18 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 16:58:38 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:00:04 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:00:15 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:00:17 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:00:37 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:10:53 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:13:22 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:26:05 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:27:59 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:29:09 [error]: Prisma error: 
+Invalid `prisma.prescripcion.create()` invocation:
+
+{
+  data: {
+    diagnosticoId: 83,
+    medicoId: 7,
+    medicamentoId: 2,
+    dosis: "1 pastilla",
+    frecuencia: "Cada 8 horas",
+    duracionDias: 5,
+    cantidad: 3,
+    ~~~~~~~~
+    instrucciones: null,
+?   id?: Int,
+?   creadoEn?: DateTime
+  },
+  include: {
+    medicamento: true,
+    medico: {
+      select: {
+        nombres: true,
+        apellidos: true
+      }
+    }
+  }
+}
+
+Unknown argument `cantidad`. Available options are marked with ?.
+2026-06-06 17:29:55 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:31:25 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:34:08 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:36:19 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:36:46 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:36:57 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 17:36:57 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 17:39:34 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 17:47:34 [info]: Ingreso registrado: ID 151
+2026-06-06 17:50:52 [info]: Paciente creado: ID 301 por admin
+2026-06-06 17:59:10 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:01:40 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:01:53 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:02:23 [error]: Prisma error: 
+Invalid `prisma.medico.findMany()` invocation:
+
+{
+  where: {
+    activo: true,
++   usuarioId: {
++     equals: Int | IntFieldRefInput,
++     in: Int[],
++     notIn: Int[],
++     lt: Int | IntFieldRefInput,
++     lte: Int | IntFieldRefInput,
++     gt: Int | IntFieldRefInput,
++     gte: Int | IntFieldRefInput,
++     not: Int | NestedIntFilter
++   }
+  },
+  select: {
+    id: true,
+    nombres: true,
+    apellidos: true,
+    especialidad: true,
+    numeroColegiado: true
+  },
+  orderBy: {
+    apellidos: "asc"
+  }
+}
+
+Argument `usuarioId` must not be null.
+2026-06-06 18:02:23 [error]: Prisma error: 
+Invalid `prisma.enfermero.findMany()` invocation:
+
+{
+  where: {
+    activo: true,
++   usuarioId: {
++     equals: Int | IntFieldRefInput,
++     in: Int[],
++     notIn: Int[],
++     lt: Int | IntFieldRefInput,
++     lte: Int | IntFieldRefInput,
++     gt: Int | IntFieldRefInput,
++     gte: Int | IntFieldRefInput,
++     not: Int | NestedIntFilter
++   }
+  },
+  select: {
+    id: true,
+    nombres: true,
+    apellidos: true,
+    turno: true
+  },
+  orderBy: {
+    apellidos: "asc"
+  }
+}
+
+Argument `usuarioId` must not be null.
+2026-06-06 18:05:02 [error]: Prisma error: 
+Invalid `prisma.medico.findMany()` invocation:
+
+{
+  where: {
+    activo: true,
++   usuarioId: {
++     equals: Int | IntFieldRefInput,
++     in: Int[],
++     notIn: Int[],
++     lt: Int | IntFieldRefInput,
++     lte: Int | IntFieldRefInput,
++     gt: Int | IntFieldRefInput,
++     gte: Int | IntFieldRefInput,
++     not: Int | NestedIntFilter
++   }
+  },
+  select: {
+    id: true,
+    nombres: true,
+    apellidos: true,
+    especialidad: true,
+    numeroColegiado: true
+  },
+  orderBy: {
+    apellidos: "asc"
+  }
+}
+
+Argument `usuarioId` must not be null.
+2026-06-06 18:05:02 [error]: Prisma error: 
+Invalid `prisma.enfermero.findMany()` invocation:
+
+{
+  where: {
+    activo: true,
++   usuarioId: {
++     equals: Int | IntFieldRefInput,
++     in: Int[],
++     notIn: Int[],
++     lt: Int | IntFieldRefInput,
++     lte: Int | IntFieldRefInput,
++     gt: Int | IntFieldRefInput,
++     gte: Int | IntFieldRefInput,
++     not: Int | NestedIntFilter
++   }
+  },
+  select: {
+    id: true,
+    nombres: true,
+    apellidos: true,
+    turno: true
+  },
+  orderBy: {
+    apellidos: "asc"
+  }
+}
+
+Argument `usuarioId` must not be null.
+2026-06-06 18:05:16 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:05:21 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:05:43 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:06:47 [info]: Login exitoso: enfermero1 (ENFERMERO)
+2026-06-06 18:06:52 [warn]: Acceso denegado: usuario enfermero1 (ENFERMERO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:06:52 [warn]: Acceso denegado: usuario enfermero1 (ENFERMERO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:07:11 [info]: Login exitoso: recepcion1 (RECEPCIONISTA)
+2026-06-06 18:07:20 [warn]: Acceso denegado: usuario recepcion1 (RECEPCIONISTA) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:07:20 [warn]: Acceso denegado: usuario recepcion1 (RECEPCIONISTA) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:07:40 [info]: Login exitoso: medico1 (MEDICO)
+2026-06-06 18:07:43 [error]: Prisma error: 
+Invalid `prisma.prescripcion.findMany()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:07:43 [error]: Prisma error: 
+Invalid `prisma.prescripcion.findMany()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:08:03 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:08:03 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:09:17 [info]: Login exitoso: medico1  (MEDICO)
+2026-06-06 18:09:24 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:09:24 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:10:09 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:10:15 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+{
+  where: {
+    id: 298
+  },
+  include: {
+    paciente: {
+      select: {
+        id: true,
+        nombres: true,
+        apellidos: true,
+        fechaNacimiento: true
+      }
+    },
+    medico: {
+      select: {
+        id: true,
+        nombres: true,
+        apellidos: true,
+        especialidad: true
+      }
+    },
+    diagnostico: {
+      include: {
+        prescripciones: {
+          include: {
+            medicamento: {
+              select: {
+                id: true,
+                nombre: true,
+                presentacion: true,
+                concentracion: true,
+                cantidad: true,
+                ~~~~~~~~
+?               nombreGenerico?: true,
+?               stockActual?: true,
+?               stockMinimo?: true,
+?               precioUnitario?: true,
+?               activo?: true,
+?               creadoEn?: true,
+?               actualizadoEn?: true,
+?               prescripciones?: true,
+?               _count?: true
+              }
+            },
+            medico: {
+              select: {
+                nombres: true,
+                apellidos: true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+Unknown field `cantidad` for select statement on model `Medicamento`. Available options are marked with ?.
+2026-06-06 18:10:15 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+{
+  where: {
+    id: 298
+  },
+  include: {
+    paciente: {
+      select: {
+        id: true,
+        nombres: true,
+        apellidos: true,
+        fechaNacimiento: true
+      }
+    },
+    medico: {
+      select: {
+        id: true,
+        nombres: true,
+        apellidos: true,
+        especialidad: true
+      }
+    },
+    diagnostico: {
+      include: {
+        prescripciones: {
+          include: {
+            medicamento: {
+              select: {
+                id: true,
+                nombre: true,
+                presentacion: true,
+                concentracion: true,
+                cantidad: true,
+                ~~~~~~~~
+?               nombreGenerico?: true,
+?               stockActual?: true,
+?               stockMinimo?: true,
+?               precioUnitario?: true,
+?               activo?: true,
+?               creadoEn?: true,
+?               actualizadoEn?: true,
+?               prescripciones?: true,
+?               _count?: true
+              }
+            },
+            medico: {
+              select: {
+                nombres: true,
+                apellidos: true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+Unknown field `cantidad` for select statement on model `Medicamento`. Available options are marked with ?.
+2026-06-06 18:10:42 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:10:44 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:10:44 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:11:17 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:11:24 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:11:24 [error]: Prisma error: 
+Invalid `prisma.cita.findUnique()` invocation:
+
+
+Error converting field "cantidad" of expected non-nullable type "Int", found incompatible value of "null".
+2026-06-06 18:13:20 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:13:38 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:13:38 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:13:56 [info]: Login exitoso: medico1 (MEDICO)
+2026-06-06 18:14:27 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:14:27 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:15:31 [info]: Login exitoso: medico1  (MEDICO)
+2026-06-06 18:15:40 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:15:40 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:15:48 [info]: Login exitoso: recepcion1 (RECEPCIONISTA)
+2026-06-06 18:16:01 [warn]: Acceso denegado: usuario recepcion1 (RECEPCIONISTA) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:16:01 [warn]: Acceso denegado: usuario recepcion1 (RECEPCIONISTA) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:16:11 [info]: Login exitoso: enfermero1 (ENFERMERO)
+2026-06-06 18:16:26 [warn]: Acceso denegado: usuario enfermero1 (ENFERMERO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:16:26 [warn]: Acceso denegado: usuario enfermero1 (ENFERMERO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:18:19 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:18:29 [info]: Login exitoso: medico1  (MEDICO)
+2026-06-06 18:18:30 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:18:30 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:18:45 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:20:38 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:21:40 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:21:47 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 18:21:54 [info]: Login exitoso: medico1 (MEDICO)
+2026-06-06 18:21:55 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:21:55 [warn]: Acceso denegado: usuario medico1 (MEDICO) intentó acceder a recurso restringido para [ADMIN]
+2026-06-06 18:22:54 [info]: Login exitoso: medico1 (MEDICO)
+2026-06-06 18:41:42 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 20:22:34 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 20:23:06 [info]: Login exitoso: admin (ADMIN)
+2026-06-06 20:30:12 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 20:30:25 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 20:31:16 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 20:35:15 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 20:35:29 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 20:35:41 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 20:35:42 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 21:47:24 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 21:47:30 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 22:17:37 [info]: Login exitoso: admin (ADMIN)
+2026-06-06 22:30:51 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 22:43:06 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 22:44:25 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 22:44:53 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 22:47:32 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 22:52:49 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 22:53:17 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-06 23:35:03 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-07 21:07:01 [info]: HospitalDB backend corriendo en http://localhost:3001
+2026-06-07 21:07:56 [warn]: Token inválido: jwt expired
+2026-06-07 21:07:56 [warn]: Token inválido: jwt expired
+2026-06-07 21:07:56 [warn]: Token inválido: jwt expired
+2026-06-07 21:07:56 [warn]: Token inválido: jwt expired
+2026-06-07 21:07:56 [warn]: Token inválido: jwt expired
+2026-06-07 21:07:56 [warn]: Token inválido: jwt expired
+2026-06-07 21:07:56 [warn]: Token inválido: jwt expired
+2026-06-07 21:07:56 [warn]: Token inválido: jwt expired
+2026-06-07 21:13:08 [info]: Login exitoso: admin (ADMIN)
+2026-06-07 21:34:49 [info]: Login exitoso: medico1 (MEDICO)
+2026-06-07 21:36:13 [info]: Login exitoso: enfermero1 (ENFERMERO)
+2026-06-07 21:36:46 [warn]: Login fallido para usuario: recepcionista1 desde ::1
+2026-06-07 21:37:04 [info]: Login exitoso: recepcion1 (RECEPCIONISTA)
+2026-06-07 22:09:46 [info]: Alta registrada: Ingreso ID 151, estado: TRASLADO
+2026-06-07 22:09:53 [info]: Alta registrada: Ingreso ID 131, estado: ALTA
+2026-06-07 22:13:16 [info]: Alta registrada: Ingreso ID 19, estado: ALTA
